@@ -29,6 +29,7 @@ jobs:
         run: |
           unzip -q UltraHeater-staging.zip -d _site
           test -s _site/index.html
+          cp -R winter-heating-guide _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
